@@ -151,7 +151,7 @@ rooms:
 - There is no visual editor: options are set in YAML.
 - Works with [card-mod](https://github.com/thomasloven/lovelace-card-mod): your styles are kept when the card redraws.
 - The tiles can also be reached with the keyboard (Tab, then Enter or Space opens the details).
-- The fonts (Orbitron, Rajdhani and Righteous) come from Google Fonts. Without internet the card uses the system fonts.
+- The fonts (Orbitron, Rajdhani and Righteous) are built into the card: it works offline, see [Fonts](#fonts).
 
 ---
 
@@ -189,6 +189,11 @@ rooms:
 Le scritte sono in italiano; con `lang: en` diventano in inglese. Le soglie si cambiano con
 `temp_min`, `temp_max`, `humidity_min`, `humidity_max` e `battery_low` (tabella più sopra).
 
+## Fonts
+
+The card works fully offline: it makes no request to Google Fonts or any other server.
+The Orbitron, Rajdhani and Righteous fonts (latin subset) are embedded in `home-thermometers-card.js`. They are licensed under the SIL Open Font License 1.1, see [OFL.txt](OFL.txt).
+
 ## License
 
-MIT
+MIT (code), see [LICENSE](LICENSE). The embedded fonts: SIL Open Font License 1.1, see [OFL.txt](OFL.txt).
