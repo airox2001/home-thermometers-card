@@ -55,10 +55,10 @@ low batteries. It comes in **four styles**: futuristic, industrial, sport and re
 
 ## Installation
 
-**Home Assistant Marketplace (2026.11 and newer):** Settings → Marketplace, search for *Home Thermometers Card* and install it.
-If it is not in the catalog yet, use **Add from link** with `https://github.com/airox2001/home-thermometers-card` (type: Dashboard).
+Search for **Home Thermometers Card** in HACS / Marketplace and install it:
 
-**HACS (2026.10 and older):** HACS → ⋮ → Custom repositories → `https://github.com/airox2001/home-thermometers-card`, category **Dashboard**, then install *Home Thermometers Card*.
+- **Home Assistant Marketplace (2026.11 and newer):** Settings → Marketplace, search for *Home Thermometers Card* and install it.
+- **HACS (2026.10 and older):** open HACS, search for *Home Thermometers Card* and download it.
 
 **Manual:** copy `home-thermometers-card.js` to `/config/www/` and add the resource `/local/home-thermometers-card.js` (JavaScript module) in Settings → Dashboards → Resources.
 
@@ -147,6 +147,7 @@ rooms:
 
 - The card is made for sensors in **°C**. The thermometers go from 10 to 30 °C; colder or warmer values are shown in full as numbers, while the drawing stops at the end of the scale.
 - A sensor that is unavailable shows **—** and is left out of the average, the warmest and the coldest room.
+- If a room's `temperature` entity does not exist (a typo, a renamed sensor), that room says **Entity not found: `<id>`** (in Italian **Entità non trovata: `<id>`**) and recovers by itself when the entity appears.
 - In the sections view the card takes the full width of the section.
 - There is no visual editor: options are set in YAML.
 - Works with [card-mod](https://github.com/thomasloven/lovelace-card-mod): your styles are kept when the card redraws.
@@ -166,9 +167,8 @@ in **quattro stili**: futuristico, industriale, sport e retrò.
 - Una **casella per stanza** con il termometro disegnato nello stile scelto, la temperatura, l'etichetta **Freddo / Ok / Caldo** (comfort 19–24 °C se non lo cambi), l'**umidità** con **Umido / Secco** fuori da 35–60 %, e la **batteria** del sensore, che diventa rossa e lampeggia quando è scarica
 - Toccando una casella si aprono i dettagli del sensore in Home Assistant
 
-**Installazione:** Impostazioni → Marketplace, cerca *Home Thermometers Card* e installala.
-Se non c'è ancora, aggiungila da link (**Add from link**) con `https://github.com/airox2001/home-thermometers-card` (tipo: Dashboard).
-Con HACS (Home Assistant 2026.10 e precedenti): HACS → ⋮ → Repository personalizzati, stesso link, categoria **Dashboard**.
+**Installazione:** cerca **Home Thermometers Card** in HACS / Marketplace e installala (Impostazioni → Marketplace da Home Assistant 2026.11; con HACS, nelle versioni precedenti, apri HACS e cercala).
+Se l'entità `temperature` di una stanza non esiste, quella stanza scrive «Entità non trovata: `<id>`» e si riprende da sola quando l'entità compare.
 
 **Configurazione:** nella dashboard Aggiungi scheda → Manuale, poi incolla:
 
